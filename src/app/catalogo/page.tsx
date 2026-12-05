@@ -456,7 +456,7 @@ const categorias: Categoria[] = [
     servicos: [
       {
         nome: "Combo",
-        preco: "R$ 150",
+        preco: "R$ 165",
         destaque: true,
         descricao: "Virilha completa, axilas e meia perna",
       },
@@ -464,9 +464,9 @@ const categorias: Categoria[] = [
         nome: "Combo virilha e axilas",
         preco: "R$ 95",
       },
-      { nome: "Axilas", preco: "R$ 35", destaque: true },
+      { nome: "Axilas", preco: "R$ 45", destaque: true },
       { nome: "Barba", preco: "R$ 40" },
-      { nome: "Buço", preco: "R$ 35" },
+      { nome: "Buço", preco: "R$ 40" },
       { nome: "Barriga", preco: "R$ 49" },
       { nome: "Braço", preco: "R$ 85" },
       {
@@ -475,15 +475,14 @@ const categorias: Categoria[] = [
         descricao: "Posterior / interna",
       },
       { nome: "Narinas", preco: "R$ 20" },
-      { nome: "Epilação do rosto", preco: "R$ 90" },
-      { nome: "Face completa", preco: "R$ 100" },
+      { nome: "Epilação do rosto", preco: "R$ 110" },
       { nome: "Glúteos", preco: "R$ 65" },
-      { nome: "Meia perna", preco: "R$ 70" },
-      { nome: "Perna completa", preco: "R$ 100" },
-      { nome: "Virilha simples", preco: "R$ 65" },
+      { nome: "Meia perna", preco: "R$ 75" },
+      { nome: "Perna completa", preco: "R$ 110" },
+      { nome: "Virilha simples", preco: "R$ 67" },
       {
         nome: "Virilha completa",
-        preco: "R$ 80",
+        preco: "R$ 89",
         destaque: true,
       },
       {
